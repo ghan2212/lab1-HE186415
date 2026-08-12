@@ -36,10 +36,10 @@ const initialProducts = [
 function App() {
   return (
     <div className="d-flex flex-column min-vh-100">
-      <Header />
+      <Header cartQuantity={0} />
       <main className="flex-grow-1">
         <HeroBanner />
-        <ProductList  />
+        <ProductList products={initialProducts} />
       </main>
 
       <Footer />
