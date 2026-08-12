@@ -11,7 +11,7 @@ function Footer() {
               Student Information
             </h5>
             <div className="d-inline-block text-start border rounded p-3 bg-white shadow-sm">
-              <p className="mb-2"><strong>Student Name:</strong> Nguyễn Thế Hằng</p>
+              <p className="mb-2"><strong>Student Name:</strong> Nguyễn Thị Hằng</p>
               <p className="mb-2"><strong>Student ID:</strong> HE186415</p>
               <p className="mb-2"><strong>Class Name:</strong> SE1801</p>
               <p className="mb-0"><strong>Email Address:</strong> hangnthe186415@fpt.edu.vn</p>
